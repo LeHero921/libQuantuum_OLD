@@ -15,7 +15,7 @@ void Application::AddObject(std::unique_ptr<Object> object) {
 }
 
 void Application::Run() {
-    while (WindowShouldClose()) {
+    while (!WindowShouldClose()) {
         float deltaTime = GetFrameTime();
 
         for (auto& object : objects) {
